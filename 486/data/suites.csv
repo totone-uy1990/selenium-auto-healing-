@@ -1,0 +1,31 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"  As a registered user
+  I want to authenticate into the application
+  So that I can access my secure account dashboard","1687","Failed login with invalid credentials","","2027-01-01","passed","2027-01-01","","Login Flow Challenge","Failed login with invalid credentials",""
+"  As a registered user
+  I want to authenticate into the application
+  So that I can access my secure account dashboard","2158","Successful login with valid credentials","","2027-01-01","passed","2027-01-01","","Login Flow Challenge","Successful login with valid credentials",""
+"  As a registered user
+  I want to authenticate into the application
+  So that I can access my secure account dashboard","36882","Failed login with invalid credentials","","2027-01-01","failed","2027-01-01","","Login Flow Challenge","Failed login with invalid credentials",""
+"  Como un cliente del sitio
+  Quiero completar un proceso de compra completo
+  Para adquirir productos exitosamente","46420","Validación de campos obligatorios en facturación","","2027-01-01","broken","2027-01-01","","Flujo de Compra de Producto en E-commerce","Validación de campos obligatorios en facturación",""
+"  Como un cliente del sitio
+  Quiero completar un proceso de compra completo
+  Para adquirir productos exitosamente","12212","Compra exitosa de un producto único","","2027-01-01","broken","2027-01-01","","Flujo de Compra de Producto en E-commerce","Compra exitosa de un producto único",""
+"  As a registered user
+  I want to authenticate into the application
+  So that I can access my secure account dashboard","2433","Failed login with invalid credentials","","2027-01-01","failed","2027-01-01","","Login Flow Challenge","Failed login with invalid credentials",""
+"  As a registered user
+  I want to authenticate into the application
+  So that I can access my secure account dashboard","1921","Failed login with invalid credentials","","2027-01-01","passed","2027-01-01","","Login Flow Challenge","Failed login with invalid credentials",""
+"  As a registered user
+  I want to authenticate into the application
+  So that I can access my secure account dashboard","2542","Failed login with invalid credentials","","2027-01-01","failed","2027-01-01","","Login Flow Challenge","Failed login with invalid credentials",""
+"  The system must allow student registration by validating data integrity.","1851","Fallo en el registro al intentar enviar el formulario vacío","","2027-01-01","passed","2027-01-01","","Student Enrollment Management","Fallo en el registro al intentar enviar el formulario vacío",""
+"  The system must allow student registration by validating data integrity.","36412","Fallo en el registro por número de teléfono inválido","","2027-01-01","broken","2027-01-01","","Student Enrollment Management","Fallo en el registro por número de teléfono inválido",""
+"  Como un cliente del sitio
+  Quiero completar un proceso de compra completo
+  Para adquirir productos exitosamente","12086","Intento de compra con pago cancelado","","2027-01-01","broken","2027-01-01","","Flujo de Compra de Producto en E-commerce","Intento de compra con pago cancelado",""
+"  The system must allow student registration by validating data integrity.","36327","Registro exitoso de un estudiante con información completa","","2027-01-01","broken","2027-01-01","","Student Enrollment Management","Registro exitoso de un estudiante con información completa",""
